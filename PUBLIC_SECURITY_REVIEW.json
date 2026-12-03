@@ -1,0 +1,263 @@
+{
+  "format_version": 1,
+  "review_date": "2026-12-03",
+  "purpose": "Sanitized source-only portfolio and project-evaluation candidate; publication pending explicit approval",
+  "file_counts": {
+    "copied_reviewed": 95,
+    "copied_modified": 24,
+    "copied_unchanged": 71,
+    "generated_public_metadata": 2,
+    "total_public_files": 97,
+    "excluded_tracked_source_derived_data_exports": 23025,
+    "excluded_tracked_held_legacy_files": 9
+  },
+  "copied_files_modified": [
+    ".gitignore",
+    "README.md",
+    "config/location_geography_reference.json",
+    "config/production_safety.example.json",
+    "docs/POSTGRESQL_LOCAL_SETUP.md",
+    "docs/PRODUCTION_READINESS.md",
+    "docs/PROJECT_SUBMISSION.md",
+    "docs/WINDOWS_LOCAL_DEPLOYMENT.md",
+    "docs/cleanup_inventory.md",
+    "docs/database_only.md",
+    "school_scraping/canonical_v4_mapper.py",
+    "school_scraping/validate_canonical_v4.py",
+    "tests/support/postgres_cluster.py",
+    "tests/support/postgres_target.py",
+    "tests/test_ack_reconciliation.py",
+    "tests/test_database_only.py",
+    "tests/test_database_only_end_to_end.py",
+    "tests/test_incremental.py",
+    "tests/test_maintenance.py",
+    "tests/test_memory.py",
+    "tests/test_pipeline_dynamic.py",
+    "tests/test_production_safety.py",
+    "tests/test_saras_dynamic.py",
+    "tests/test_scrape_pipeline.py"
+  ],
+  "generated_files": [
+    "PUBLIC_FILE_MANIFEST.json",
+    "PUBLIC_SECURITY_REVIEW.json"
+  ],
+  "source_provenance": {
+    "development_commit": "167be037f25b5152f4260efc4de19904788b6271",
+    "history_copied": false,
+    "school_fixtures": "Independently constructed synthetic fixtures, not sampled or anonymized source records; numeric token nonassignment is not globally provable",
+    "source_legal_status": "Both source mappers report pending legal review; no UDISE data license is asserted",
+    "geography": "Official geography/catalog references, PIN facts, citations, dates and geographic cautions retained; institutional names, full UDISE identifiers and school-level excerpts withheld. No school dataset is redistributed."
+  },
+  "excluded_content": [
+    "Original .git and history",
+    "Real raw/canonical school data and duplicated exports",
+    "data/",
+    "final_data-zipped/",
+    "reports/ and six private coverage reports",
+    "logs/ and scheduler log",
+    "archive/ and held legacy collectors",
+    "Database dumps and historical PostgreSQL evidence",
+    "Private runtime validation, recovery and snapshot files",
+    "Environment secrets, credential/header/session/browser state and IDE configuration",
+    "Private local submission-review document"
+  ],
+  "verification": {
+    "verification_date": "2026-12-01",
+    "candidate_project_module_root": "Web-Scrapping-public",
+    "interpreter_version": "3.14.6",
+    "pytest_version": "9.2.0",
+    "runtime_dependencies": "previous independent pip check passed; requirements unchanged",
+    "network_policy": "sandbox-restricted execution plus explicit Python connection guards",
+    "database_policy": "all DB/PG/test-DSN routing absent; connection functions blocked; no database provisioning",
+    "compile": {
+      "exit_code": 0,
+      "cache_outside_candidate": true
+    },
+    "imports": {
+      "modules": 37,
+      "exit_code": 0,
+      "unmocked_database_network_attempts": 0
+    },
+    "discovery": {
+      "collected": 437,
+      "exit_code": 0,
+      "unmocked_database_network_attempts": 0
+    },
+    "focused": {
+      "passed": 293,
+      "failed": 0,
+      "skipped": 0,
+      "subtests": 471,
+      "exit_code": 0,
+      "unmocked_database_network_attempts": 0,
+      "skip_reasons": {}
+    },
+    "full": {
+      "passed": 394,
+      "failed": 0,
+      "skipped": 43,
+      "subtests": 621,
+      "exit_code": 0,
+      "unmocked_database_network_attempts": 0,
+      "skip_reasons": {
+        "Dedicated Section13B disposable DSN not supplied": 4,
+        "Dedicated disposable database-only DSN not supplied": 14,
+        "Isolated PostgreSQL test DSN not supplied": 13,
+        "Explicit isolated PostgreSQL DSN was not supplied": 12
+      }
+    },
+    "scheduler": {
+      "enabled": false,
+      "time": "23:00",
+      "timezone": "Asia/Kolkata"
+    },
+    "default_database_enabled": false,
+    "status": "PASSED"
+  },
+  "security_review": {
+    "reviewed_allowlist_only": true,
+    "source_data_files_found": 0,
+    "known_source_identifier_matches": 0,
+    "private_secret_value_matches": 0,
+    "held_signature_value_matches": 0,
+    "provider_credential_or_private_key_patterns_found": 0,
+    "private_absolute_machine_paths_found": 0,
+    "large_files_over_5_mib": 0,
+    "symlinks_or_junctions": 0,
+    "credential_shaped_fixture": {
+      "path": "tests/test_memory.py",
+      "classification": "Intentionally constructed example.com URL-redaction input; no real credential",
+      "action": "Retained for redaction regression"
+    },
+    "limits": "Pattern/value comparison and manual review found no remaining real-school/person/contact payloads or private operational evidence in the candidate; no scan proves universal absence or data rights",
+    "verification_date": "2026-12-03",
+    "institutional_example_exposure": {
+      "removed_examples": 2,
+      "remaining_matches_in_approved_public_files": 0,
+      "scope": "All 97 approved public files checked against both full names, full codes and reviewed aliases; citations retained without identity-bearing examples",
+      "new_synthetic_examples": 0
+    }
+  },
+  "safe_defaults": {
+    "scheduler_enabled": false,
+    "time": "23:00",
+    "timezone": "Asia/Kolkata",
+    "database_enabled": false,
+    "production_approvals": false,
+    "source_location_caution": "An existing Haryana SARAS location remains enabled; bare collectors are operational. Documentation examples use dry-run only."
+  },
+  "git_state": {
+    "verification_date": "2026-12-03",
+    "fresh_local_initialization_explicitly_approved": true,
+    "commits": 0,
+    "staged_files": 97,
+    "remotes": 0,
+    "original_git_objects_copied": false,
+    "approved_path_count": 97,
+    "staging_policy": "Only the same 97 manifest-approved paths may be staged; final staged blob verification is recorded separately. Publish only an explicitly approved commit, never a .git archive or all-object export."
+  },
+  "original_integrity": {
+    "passed": true,
+    "file_metadata_compared": 81136,
+    "protected_sha256_compared": 113,
+    "git_head_and_status_unchanged": true,
+    "scope": "All accessible original files compared by size/time; protected reviewed files, secrets, logs and evidence compared by SHA-256; no full content hash of every dataset file",
+    "durable_encrypted_backup": "Pending; exhaustive backup and BitLocker changes explicitly skipped",
+    "verification_date": "2026-12-01",
+    "post_resolution_check": {
+      "date": "2026-12-03",
+      "protected_sha256_compared": 113,
+      "git_head_and_status_unchanged": true,
+      "original_project_modified": false,
+      "note": "No new full-dataset hashing or backup was performed."
+    }
+  },
+  "initial_verification_issues": [
+    {
+      "issue": "Synthetic temporary-root mismatch",
+      "resolution": "Public test fixture corrected; production standardizer unchanged"
+    },
+    {
+      "issue": "Git refused cross-account ownership during ignore test",
+      "resolution": "Exact-path process-local Git trust used; no global Git/NTFS change"
+    },
+    {
+      "issue": "Initial Windows child cleanup assertion failed once",
+      "resolution": "Passed both subsequent suite runs without changing supervision code; retain as an operational acceptance limitation"
+    }
+  ],
+  "remaining_approval_gates": [
+    "Verify or create the specified new empty destination repository if absent, then approve publication separately; no repository creation was performed automatically",
+    "Review final manifest and approve publication destination; use a new empty repository, not a force-push over exposed history",
+    "Choose an explicit code license/attribution policy if desired; none added automatically",
+    "Resolve earlier public repository/history exposure separately; no history/visibility changes performed",
+    "Keep source authorization and all data redistribution permission unresolved unless documented by the relevant rights holder",
+    "Complete durable encrypted private backup and recovery planning separately",
+    "Keep production, database integration target and continuous scheduler activation unapproved"
+  ],
+  "publication_status": "CONTENT BLOCKER RESOLVED; NO-GO for publication until the destination is accessible, verified empty and separately approved. No commit or push performed.",
+  "manifest_file": "PUBLIC_FILE_MANIFEST.json",
+  "publication_blocker_resolution": {
+    "date": "2026-12-03",
+    "modified_public_paths": [
+      "config/location_geography_reference.json",
+      "PUBLIC_FILE_MANIFEST.json",
+      "PUBLIC_SECURITY_REVIEW.json"
+    ],
+    "institutional_facts_removed": 2,
+    "school_level_excerpts_cleared": 2,
+    "identifying_reference_title_generalized": true,
+    "shortened_institution_alias_generalized": true,
+    "government_citations_retained": 4,
+    "citation_urls_dates_pages_rows_preserved": true,
+    "facts_key_preserved_as_empty_array": true,
+    "geographic_scopes_pin_data_and_coverage_cautions_preserved": true,
+    "mumbai_civil_district_boundary_mapping_verified": false,
+    "other_configuration_changed": false,
+    "new_school_identities_added": false,
+    "content_blocker_resolved": true,
+    "affected_offline_verification": {
+      "verification_date": "2026-12-03",
+      "selection": [
+        "tests/test_config.py",
+        "tests/test_coverage.py"
+      ],
+      "exit_code": 0,
+      "passed": 54,
+      "failed": 0,
+      "skipped": 0,
+      "subtests": 70,
+      "seconds": 5.42,
+      "unmocked_database_network_attempts": 0,
+      "full_suite_rerun": false,
+      "json_files_parsed": 7,
+      "geography_boundary_caution_preserved": true
+    },
+    "privacy_json_and_documentation_review": {
+      "verification_date": "2026-12-03",
+      "approved_files": 97,
+      "json_files_parsed": 7,
+      "removed_institution_identity_matches": 0,
+      "known_source_identifier_matches": 0,
+      "private_secret_value_matches": 0,
+      "held_legacy_signature_matches": 0,
+      "private_machine_path_findings": 0,
+      "credential_pattern_classification": "Only the previously reviewed synthetic URL-redaction fixture in tests/test_memory.py",
+      "files_over_5_mib": 0,
+      "reparse_points": 0,
+      "local_document_links_verified": 48,
+      "broken_links": 0
+    },
+    "full_suite_rerun": false,
+    "historical_verification_note": "The original verification object retains the actual December 1 full and focused executions. On December 3, only the affected configuration and coverage suites plus explicit JSON and privacy checks were run."
+  },
+  "destination_verification": {
+    "verification_date": "2026-12-03",
+    "repository": "raju1207/Web-Scrapping-public",
+    "connector_http_status": 404,
+    "anonymous_http_status": 404,
+    "exists_and_accessible": false,
+    "empty_history_verified": false,
+    "note": "Repository not found or inaccessible. Operator must create a new empty repository if absent; no creation or visibility change performed."
+  }
+}
